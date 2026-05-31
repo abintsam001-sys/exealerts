@@ -13,7 +13,7 @@ const DISCORD_TOKEN       = process.env.DISCORD_TOKEN;       // Your Discord bot
 const NOTIFICATION_CHANNEL_ID = process.env.CHANNEL_ID;     // Channel to send notifications
 const YOUTUBE_CHANNEL_ID  = process.env.YOUTUBE_CHANNEL_ID; // Your YouTube channel ID (UCxxxxxxxx)
 const YOUTUBE_API_KEY     = process.env.YOUTUBE_API_KEY;    // YouTube Data API v3 key
-const CHECK_INTERVAL_MS   = 2 * 60 * 1000;                  // Check every 2 minutes
+const CHECK_INTERVAL_MS   = 5 * 60 * 1000;                  // Check every 2 minutes
 
 // ─── STATE ───────────────────────────────────────────────────
 let lastLiveVideoId = null;
