@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passport Office – Velmora District</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05030a;--panel:#0e0a1a;--pur:#8f2bff;--pur2:#b36bff;--sil:#dfe2ea;--muted:#9b94b3;--line:#2a2145;--ok:#3ddc97;--bad:#ff5c7a;
+--hd:"Chakra Petch","Arial Narrow",sans-serif;--bd:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--sil);font:400 17px/1.65 var(--bd);background-image:radial-gradient(800px 500px at 80% 0%,rgba(143,43,255,.22),transparent 70%),linear-gradient(rgba(143,43,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(143,43,255,.05) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+a{color:inherit}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;border-bottom:1px solid var(--line);backdrop-filter:blur(8px);position:sticky;top:0;z-index:5;background:rgba(5,3,10,.8)}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px var(--hd);letter-spacing:.12em;text-decoration:none}
+.brand img{width:44px;height:44px;mix-blend-mode:screen}
+nav a{margin-left:26px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover,nav a:focus-visible{color:var(--pur2)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center;padding:9vh 6vw 10vh;max-width:1240px;margin:auto}
+h1{font:700 clamp(44px,6.4vw,84px)/1 var(--hd);margin:0 0 22px;letter-spacing:.01em;text-transform:uppercase}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--sil),var(--pur2) 60%,var(--pur));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:48ch;color:var(--muted);margin:0 0 30px}
+.btn{display:inline-block;border:0;padding:15px 30px;font:700 16px var(--hd);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;color:#fff;background:linear-gradient(135deg,#7a1fe0,var(--pur));text-decoration:none;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);box-shadow:0 0 28px rgba(143,43,255,.5)}
+.btn:hover{filter:brightness(1.2)}
+.btn.alt{background:transparent;color:var(--sil);box-shadow:inset 0 0 0 2px var(--sil);clip-path:none;border-radius:2px}
+:focus-visible{outline:3px solid var(--pur2);outline-offset:3px}
+.logo{width:100%;max-width:560px;justify-self:center;mix-blend-mode:screen;filter:drop-shadow(0 0 40px rgba(143,43,255,.45));animation:rise 1.2s ease-out both}
+@keyframes rise{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+section.band{padding:8vh 6vw;border-top:1px solid var(--line)}
+.wrap{max-width:1000px;margin:auto}
+h2{font:700 clamp(30px,4vw,46px)/1.05 var(--hd);margin:0 0 28px;text-transform:uppercase;letter-spacing:.03em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--pur);padding:20px}
+.steps li::before{content:"Step " counter(s);font-weight:700;color:var(--pur2);font-size:14px}
+.steps h3{margin:4px 0 6px;font:700 22px var(--hd)}.steps p{margin:0;color:var(--muted)}
+.rules{columns:2;column-gap:48px;padding-left:20px;margin:0}.rules li{margin-bottom:10px;break-inside:avoid}.rules li::marker{color:var(--pur)}
+footer{padding:32px 6vw;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+#ov{position:fixed;inset:0;background:rgba(3,1,8,.8);display:none;align-items:center;justify-content:center;padding:16px;z-index:9;backdrop-filter:blur(4px)}
+#ov.on{display:flex}
+.box{background:var(--panel);border:1px solid var(--pur);width:min(620px,100%);max-height:92vh;overflow:auto;padding:28px;position:relative;box-shadow:0 0 60px rgba(143,43,255,.35)}
+.x{position:absolute;right:12px;top:8px;background:none;border:0;font-size:30px;cursor:pointer;color:var(--muted)}
+.box h3{font:700 28px var(--hd);margin:0 0 6px;text-transform:uppercase}
+label{display:block;font-weight:700;margin:14px 0 4px}
+input[type=text]{width:100%;padding:12px;border:1.5px solid var(--line);background:#07040f;color:var(--sil);font:inherit}
+input[type=text]:focus{border-color:var(--pur2)}
+.bar{height:5px;background:var(--line);margin:12px 0 20px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pur),var(--pur2));transition:width .3s}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 14px;border:1.5px solid var(--line);background:#07040f;color:var(--sil);font:inherit;cursor:pointer}
+.opt:hover{border-color:var(--pur2)}.opt.sel{border-color:var(--pur2);background:#1a1033;font-weight:700}
+.row{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+.err{color:var(--bad);font-weight:500;min-height:1.4em}
+.score{font:700 56px var(--hd)}
+.pp{position:relative;overflow:hidden;padding:22px;border:1px solid var(--sil);background:linear-gradient(120deg,#160b2e,#2a1357 55%,#160b2e);clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pp::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.12) 50%,transparent 60%);transform:translateX(-100%);animation:sweep 1.4s .3s ease-out forwards}
+@keyframes sweep{to{transform:translateX(100%)}}
+.pl{position:absolute;right:10px;top:6px;width:96px;mix-blend-mode:screen;opacity:.9}
+.pp h4{margin:0 0 14px;font:700 20px var(--hd);letter-spacing:.14em;color:var(--pur2)}
+.pp dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0}.pp dt{color:var(--muted);font-size:14px}.pp dd{margin:0;font-weight:700;word-break:break-word}
+.stamp{position:absolute;right:16px;bottom:12px;border:3px double var(--ok);color:var(--ok);font:700 24px var(--hd);padding:2px 12px;transform:rotate(-10deg);letter-spacing:.12em}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.logo{order:-1;max-width:340px}.steps{grid-template-columns:1fr}.rules{columns:1}nav a:not(:last-child){display:none}}
+@media print{body *{visibility:hidden}.pp,.pp *{visibility:visible}.pp{position:fixed;left:0;top:0;width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#"><img src="logo.png" alt=""><span id="bn">VELMORA DISTRICT</span></a>
+  <nav><a href="#how">How it works</a><a href="#rules">Key rules</a><a id="dc" href="#">Discord</a></nav>
+</header>
+<main>
+<div class="hero">
+  <div>
+    <h1>Welcome to <em>Velmora District</em></h1>
+    <p>Every new citizen needs a passport before entering the city. Read the rules, answer 10 questions, and score at least 8 to be approved.</p>
+    <button class="btn" id="apply">Apply for passport</button>
+    <a class="btn alt" href="#rules" style="margin-left:10px">Read key rules</a>
+  </div>
+  <img class="logo" src="logo.png" alt="Velmora District logo">
+</div>
+<section class="band" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Enter your details</h3><p>Your character name and Discord username.</p></li>
+    <li><h3>Answer 10 questions</h3><p>All questions come from the server rules. Score 8 or more to pass.</p></li>
+    <li><h3>Collect your passport</h3><p>Save or print it. Staff are notified and will whitelist you.</p></li>
+  </ol>
+</div></section>
+<section class="band" id="rules"><div class="wrap">
+  <h2>Rules to know before you apply</h2>
+  <ul class="rules">
+    <li>Show fear when held at gunpoint or taken hostage, and comply.</li>
+    <li>No metagaming, stream sniping or using information from alternate characters.</li>
+    <li>No RDM or VDM: communicate before you attack.</li>
+    <li>After an auto-revive or burnt body, the New Life Rule applies.</li>
+    <li>Safe zones: leave within 15 minutes if a situation starts there.</li>
+    <li>The city is a safe zone from 2 AM until the morning restart.</li>
+    <li>Hostages: one at a time, 30 minutes maximum, demands up to 50 Lakhs.</li>
+    <li>Combat logging wipes your inventory.</li>
+  </ul>
+  <p style="color:var(--muted);margin-top:20px">This is a summary. The full rules are in our Discord.</p>
+</div></section>
+</main>
+<footer id="foot"></footer>
+<div id="ov" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box"><button class="x" id="close" aria-label="Close">×</button><div id="body"></div></div></div>
+<script>
+/* ===== EDIT THESE ===== */
+const CONFIG={
+  serverName:"VELMORA DISTRICT",
+  discordInvite:"https://discord.gg/yourinvite",
+  webhook:"https://discord.com/api/webhooks/1577331882914484406/61yIS8c2Bk8AvhVbaB_2kOG6LE9kYIq6w2YBpgjce6x4OSchPscRUWT-e7oiYcCIID3-",          // Discord webhook URL (optional). Staff get a message when someone passes.
+  passMark:1,
+  cooldownMinutes:1   // wait time after a failed attempt
+};
+/* Correct answer is always the first option here; options are shuffled when shown. */
+const QUESTIONS=[
+ {t:"Fear RP",q:"Your character is held at gunpoint by a hostile group. What must you do?",a:["Show fear for your character’s life and comply with their demands","Fight back to protect your gang","Log out of the server","Call friends on Discord to help"]},
+ {t:"Metagaming",q:"Which of these is metagaming?",a:["Telling a friend on Discord where a rival is in the city","Calling a friend in the city using your in-game phone","Hiding from police in a building","Asking a stranger for directions"]},
+ {t:"RDM",q:"What is Random Deathmatch (RDM)?",a:["Attacking or killing a player without a valid trigger or communication","Killing someone after a robbery negotiation fails","Shooting at a wall to warn someone","Defending yourself after being attacked"]},
+ {t:"New Life Rule",q:"You were auto-revived after being killed. What applies?",a:["You forget how you died and must leave that situation","You can return and take revenge immediately","You can tell your gang who killed you","Nothing, you continue as before"]},
+ {t:"Hostage rules",q:"What is the maximum time a hostage may be held, and how many hostages can you take?",a:["30 minutes, and only 1 hostage","1 hour, and 2 hostages","30 minutes, and 3 hostages","No limit, and 1 hostage"]},
+ {t:"Hostage demands",q:"What is the maximum asset value you may demand for a hostage?",a:["50 Lakhs","10 Lakhs","1 Crore","There is no limit"]},
+ {t:"Safe zones",q:"A situation starts inside a safe zone. How long do the players have to leave it?",a:["15 minutes","5 minutes","30 minutes","1 hour"]},
+ {t:"City safe zone",q:"From what time is the whole city a safe zone until the morning restart?",a:["2 AM","12 AM","4 AM","6 AM"]},
+ {t:"Combat logging",q:"What happens if you combat log during a situation?",a:["Your inventory is wiped","You get a verbal reminder only","You are given a new character","Nothing, if you rejoin quickly"]},
+ {t:"AFK grinding",q:"You go AFK in a whitelisted job to collect the pay. What is the result?",a:["You are removed from the job and your character is deleted with its assets","You get a warning and keep the money","You lose the money only","You are moved to a different job"]}
+];
+/* ===== APP ===== */
+const $=s=>document.querySelector(s),body=$("#body"),ov=$("#ov");
+document.title="Passport Office – "+CONFIG.serverName;
+$("#bn").textContent=CONFIG.serverName;$("#dc").href=CONFIG.discordInvite;
+$("#foot").textContent="© "+new Date().getFullYear()+" "+CONFIG.serverName+". Not affiliated with Rockstar Games or Cfx.re.";
+let st;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function open(){
+  const until=+store.get("pp_until")||0;
+  ov.classList.add("on");
+  if(Date.now()<until){const m=Math.ceil((until-Date.now())/60000);
+    body.innerHTML='<h3 id="mt">Try again later</h3><p>You can retry in about '+m+' minute(s). Use the time to re-read the rules.</p><div class="row"><button class="btn" onclick="shut()">Close</button></div>';return}
+  st={name:"",dc:"",i:0,score:0,miss:[],qs:shuffle(QUESTIONS).map(x=>({...x,o:shuffle(x.a.map((v,k)=>({v,ok:k===0})))})),pick:null};
+  form();
+}
+function shut(){ov.classList.remove("on")}
+function form(){
+  body.innerHTML='<h3 id="mt">Passport application</h3><p>Enter your details, then answer '+QUESTIONS.length+' questions. You need '+CONFIG.passMark+' correct to pass.</p>'+
+  '<label for="n">Character name</label><input type="text" id="n" maxlength="40" autocomplete="off">'+
+  '<label for="d">Discord username</label><input type="text" id="d" maxlength="40" autocomplete="off">'+
+  '<div class="err" id="e"></div><div class="row"><span></span><button class="btn" id="go">Start questions</button></div>';
+  $("#go").onclick=()=>{const n=$("#n").value.trim(),d=$("#d").value.trim();
+    if(n.length<3||d.length<2){$("#e").textContent="Enter your character name and Discord username.";return}
+    st.name=n;st.dc=d;ask()};
+}
+function ask(){
+  const q=st.qs[st.i],pct=(st.i/st.qs.length*100);st.pick=null;
+  body.innerHTML='<h3 id="mt">Question '+(st.i+1)+' of '+st.qs.length+'</h3><div class="bar"><i style="width:'+pct+'%"></i></div><p><b></b></p><div id="opts"></div><div class="err" id="e"></div><div class="row"><span></span><button class="btn" id="nx">'+(st.i===st.qs.length-1?"Finish":"Next question")+'</button></div>';
+  body.querySelector("p b").textContent=q.q;
+  q.o.forEach((o,k)=>{const b=document.createElement("button");b.className="opt";b.textContent=o.v;
+    b.onclick=()=>{st.pick=k;document.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));b.classList.add("sel")};$("#opts").appendChild(b)});
+  $("#nx").onclick=()=>{if(st.pick===null){$("#e").textContent="Choose an answer to continue.";return}
+    if(q.o[st.pick].ok)st.score++;else st.miss.push(q.t);
+    st.i++;st.i<st.qs.length?ask():finish()};
+}
+function finish(){
+  const pass=st.score>=CONFIG.passMark;
+  if(!pass){store.set("pp_until",Date.now()+CONFIG.cooldownMinutes*60000);
+    const topics=[...new Set(st.miss)].join(", ");
+    body.innerHTML='<h3 id="mt">Not approved yet</h3><div class="score" style="color:var(--bad)">'+st.score+'/'+st.qs.length+'</div><p>You need '+CONFIG.passMark+' to pass. Re-read these topics: <b id="tp"></b>.</p><p>You can try again in '+CONFIG.cooldownMinutes+' minutes.</p><div class="row"><span></span><button class="btn" onclick="shut()">Close</button></div>';
+    $("#tp").textContent=topics;return}
+  const no="PP-"+Math.floor(100000+Math.random()*900000),dt=new Date().toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"});
+  body.innerHTML='<h3 id="mt">Passport approved</h3><div class="score" style="color:var(--ok)">'+st.score+'/'+st.qs.length+'</div>'+
+  '<div class="pp"><img class="pl" src="logo.png" alt=""><h4 id="sn"></h4><dl><dt>Name</dt><dd id="pn"></dd><dt>Discord</dt><dd id="pd"></dd><dt>Passport no.</dt><dd>'+no+'</dd><dt>Issued</dt><dd>'+dt+'</dd><dt>Exam score</dt><dd>'+st.score+' / '+st.qs.length+'</dd></dl><div class="stamp">APPROVED</div></div>'+
+  '<p style="color:var(--muted);font-size:15px">Save a screenshot or print this passport. Share the passport number with staff in Discord to be whitelisted.</p>'+
+  '<div class="row"><button class="btn alt" onclick="window.print()">Print or save as PDF</button><button class="btn" onclick="shut()">Done</button></div>';
+  $("#sn").textContent=CONFIG.serverName+" PASSPORT";$("#pn").textContent=st.name;$("#pd").textContent=st.dc;
+  if(CONFIG.webhook){try{fetch(CONFIG.webhook,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({content:"**Passport approved**\nName: "+st.name+"\nDiscord: "+st.dc+"\nPassport: "+no+"\nScore: "+st.score+"/"+st.qs.length})})}catch(e){}}
+}
+$("#apply").onclick=open;$("#close").onclick=shut;
+ov.addEventListener("click",e=>{if(e.target===ov)shut()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")shut()});
+</script>
+</body>
+</html>
